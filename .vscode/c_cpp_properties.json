@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "LibJK++",
+            "compilerPath": "C:/Program Files/MSYS2/clang64/bin/clang++.exe",
+            "cppStandard": "c++26",
+            "intelliSenseMode": "windows-clang-x64",
+            "includePath": [
+                "C:/Program Files/MSYS2/clang64/include/c++/v1",
+                "C:/VulkanSDK/1.4.321.1/Include",
+                "C:/JK Workshop/API/Include/JK",
+                "C:/JK Workshop/Dev/LibJK++"
+            ]
+        }
+    ],
+    "version": 4
+}

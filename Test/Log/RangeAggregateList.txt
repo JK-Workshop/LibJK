@@ -1,0 +1,2 @@
+Feniwck tree testcase 1 passed - 0.000000 ms.
+Feniwck tree testcase 2 passed - 13.805000 ms.

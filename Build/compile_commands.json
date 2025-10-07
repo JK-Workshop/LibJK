@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/JK Workshop/Dev/LibJK++/Build",
+  "command": "C:\\PROGRA~1\\MSYS2\\clang64\\bin\\CLANG_~1.EXE -IC:/VulkanSDK/1.4.321.1/Include -I\"C:/JK Workshop/API/Include/JK\" -I\"C:/JK Workshop/Dev/LibJK++\" -g -std=c++26 -O3 -Wall -Werror -msse -mavx -mavx2 -mfma @CMakeFiles\\Tests.dir\\Src\\Main.cpp.obj.modmap -o CMakeFiles\\Tests.dir\\Src\\Main.cpp.obj -c \"C:\\JK Workshop\\Dev\\LibJK++\\Src\\Main.cpp\"",
+  "file": "C:/JK Workshop/Dev/LibJK++/Src/Main.cpp",
+  "output": "C:/JK Workshop/Dev/LibJK++/Build/CMakeFiles/Tests.dir/Src/Main.cpp.obj"
+}
+]

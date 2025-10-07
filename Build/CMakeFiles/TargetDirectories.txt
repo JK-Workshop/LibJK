@@ -1,0 +1,3 @@
+C:/JK Workshop/Dev/LibJK++/Build/CMakeFiles/Tests.dir
+C:/JK Workshop/Dev/LibJK++/Build/CMakeFiles/edit_cache.dir
+C:/JK Workshop/Dev/LibJK++/Build/CMakeFiles/rebuild_cache.dir
